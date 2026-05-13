@@ -27,6 +27,13 @@ $font-family-serif: 'Playfair Display', serif;
   --navy: #0A192F;
 }
 
+html {
+  scroll-padding-top: 100px;
+  @media (max-width: 768px) {
+    scroll-padding-top: 80px;
+  }
+}
+
 body {
   font-family: $font-family-sans-serif;
   color: $primary;
@@ -42,6 +49,15 @@ h1, h2, h3, h4, h5, h6, .font-serif {
 .bg-navy { background-color: $primary !important; }
 .text-gold { color: $accent !important; }
 
+header.vh-100 {
+  @media (max-width: 768px) {
+    height: auto !important;
+    min-height: 100vh;
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+}
+
 .glass-nav {
   background: rgba(10, 25, 47, 0.85);
   backdrop-filter: blur(10px);
@@ -53,6 +69,15 @@ h1, h2, h3, h4, h5, h6, .font-serif {
     background: #0A192F !important;
     backdrop-filter: none;
     border-bottom: 1px solid rgba(197, 160, 89, 0.3);
+  }
+
+  @media (max-width: 991px) {
+    background: #0A192F !important;
+    .navbar-collapse {
+      background: #0A192F;
+      padding: 1rem;
+      border-top: 1px solid rgba(197, 160, 89, 0.1);
+    }
   }
 }
 
@@ -109,6 +134,20 @@ h1, h2, h3, h4, h5, h6, .font-serif {
 
 .section-padding {
   padding: 100px 0;
+  @media (max-width: 768px) {
+    padding: 60px 0;
+  }
+}
+
+// Background Decorative Icon Adjustment
+.opacity-10 {
+  @media (max-width: 768px) {
+    opacity: 0.05 !important;
+    i {
+      width: 150px !important;
+      height: 150px !important;
+    }
+  }
 }
 
 // Practice Area Cards
@@ -116,6 +155,9 @@ h1, h2, h3, h4, h5, h6, .font-serif {
   background: #fff;
   border: 1px solid rgba(10, 25, 47, 0.05);
   padding: 3.5rem 2.5rem;
+  @media (max-width: 768px) {
+    padding: 2rem 1.5rem;
+  }
   transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
   height: 100%;
   position: relative;
